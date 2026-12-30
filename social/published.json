@@ -1,5 +1,5 @@
 {
- "last": "2026-12-28",
+ "last": "2026-12-30",
  "batch-01": [
   "clip_01_divertimento.mp4"
  ],
@@ -77,6 +77,7 @@
   "clip_02_geografia.mp4"
  ],
  "batch-15": [
-  "clip_00_rapid.mp4"
+  "clip_00_rapid.mp4",
+  "clip_01_divertimento.mp4"
  ]
 }
